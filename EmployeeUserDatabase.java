@@ -8,6 +8,6 @@ package lab4;
  *
  * @author Esraa Elsayed
  */
-public class NewClass {
+public class EmployeeUserDatabase {
     
 }
